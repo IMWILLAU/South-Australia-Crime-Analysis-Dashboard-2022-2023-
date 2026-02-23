@@ -1,5 +1,5 @@
 ## South Australia Crime Analysis Dashboard (2022–2023)
-A complete Excel-based data cleaning, analytics, and dashboarding project
+Excel data cleaning, analytics and dashboarding project
 
 This project presents an analysis of South Australian crime data for the 2022–2023 reporting period. It demonstrates practical skills in data cleaning, exploratory analysis, pivot-based reporting, KPI creation, and interactive dashboard design using Microsoft Excel.
 
